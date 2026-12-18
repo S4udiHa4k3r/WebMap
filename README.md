@@ -190,6 +190,11 @@ New entries and improvements are welcome. Every page follows the same template
 (arises, proof of concept, detection, remediation, references), stays
 educational, and keeps the defensive focus. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Author
+
+Created and maintained by **S4udiHa4k3r**.
+GitHub: [@S4udiHa4k3r](https://github.com/S4udiHa4k3r) - Website: [1337te4m.online](https://1337te4m.online)
+
 ## License
 
 Released under the [MIT License](LICENSE).
