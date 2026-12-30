@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="WebMap" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner.svg" alt="WebMap" width="100%">
+  </picture>
 </p>
 
 <p align="center">
